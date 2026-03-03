@@ -5,3 +5,5 @@ def add_task(task):
 
 def show_tasks():
     print("All tasks:", tasks)
+    print("Current Tasks List:")
+    print(tasks)
